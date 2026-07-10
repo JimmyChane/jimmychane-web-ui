@@ -1,0 +1,69 @@
+.light {
+  /* --- Blue Scale (Vibrant / Brand Blue) --- */
+  --color-blue-100: oklch(0.96 0.05 260); /* Pale Sky */
+  --color-blue-200: oklch(0.9 0.1 260);
+  --color-blue-300: oklch(0.82 0.15 260);
+  --color-blue-400: oklch(0.74 0.19 260);
+  --color-blue-500: oklch(0.65 0.22 260); /* Pure Energetic Blue */
+  --color-blue-600: oklch(0.55 0.19 260);
+  --color-blue-700: oklch(0.45 0.15 260);
+  --color-blue-800: oklch(0.35 0.11 260);
+  --color-blue-900: oklch(0.25 0.08 260); /* Deep Night Blue */
+
+  /* --- Slate Scale (Gray-ish / Cool Neutrals) --- */
+  --color-slate-100: oklch(0.98 0.01 250); /* Near white frost */
+  --color-slate-200: oklch(0.94 0.015 250);
+  --color-slate-300: oklch(0.88 0.02 250);
+  --color-slate-400: oklch(0.8 0.025 250);
+  --color-slate-500: oklch(0.72 0.03 250); /* Muted Cool Gray */
+  --color-slate-600: oklch(0.6 0.03 250);
+  --color-slate-700: oklch(0.48 0.03 250);
+  --color-slate-800: oklch(0.35 0.03 250);
+  --color-slate-900: oklch(0.22 0.03 250); /* Cool Charcoal */
+
+  /* --- Indigo Scale (Deep / Heavy / Professional) --- */
+  --color-indigo-100: oklch(0.92 0.08 275);
+  --color-indigo-200: oklch(0.82 0.14 275);
+  --color-indigo-300: oklch(0.7 0.18 275);
+  --color-indigo-400: oklch(0.58 0.21 275);
+  --color-indigo-500: oklch(0.45 0.19 275); /* Rich Royal Indigo */
+  --color-indigo-600: oklch(0.35 0.16 275);
+  --color-indigo-700: oklch(0.25 0.12 275);
+  --color-indigo-800: oklch(0.18 0.08 275);
+  --color-indigo-900: oklch(0.12 0.05 275); /* Near Black Navy */
+}
+
+.dark {
+  /* --- Blue Scale (Reversed) --- */
+  --color-blue-100: oklch(0.25 0.08 260);
+  --color-blue-200: oklch(0.35 0.11 260);
+  --color-blue-300: oklch(0.45 0.15 260);
+  --color-blue-400: oklch(0.55 0.19 260);
+  --color-blue-500: oklch(0.65 0.22 260);
+  --color-blue-600: oklch(0.74 0.19 260);
+  --color-blue-700: oklch(0.82 0.15 260);
+  --color-blue-800: oklch(0.9 0.1 260);
+  --color-blue-900: oklch(0.96 0.05 260);
+
+  /* --- Slate Scale (Reversed) --- */
+  --color-slate-100: oklch(0.22 0.03 250);
+  --color-slate-200: oklch(0.35 0.03 250);
+  --color-slate-300: oklch(0.48 0.03 250);
+  --color-slate-400: oklch(0.6 0.03 250);
+  --color-slate-500: oklch(0.72 0.03 250);
+  --color-slate-600: oklch(0.8 0.025 250);
+  --color-slate-700: oklch(0.88 0.02 250);
+  --color-slate-800: oklch(0.94 0.015 250);
+  --color-slate-900: oklch(0.98 0.01 250);
+
+  /* --- Indigo Scale (Reversed) --- */
+  --color-indigo-100: oklch(0.12 0.05 275);
+  --color-indigo-200: oklch(0.18 0.08 275);
+  --color-indigo-300: oklch(0.25 0.12 275);
+  --color-indigo-400: oklch(0.35 0.16 275);
+  --color-indigo-500: oklch(0.45 0.19 275);
+  --color-indigo-600: oklch(0.58 0.21 275);
+  --color-indigo-700: oklch(0.7 0.18 275);
+  --color-indigo-800: oklch(0.82 0.14 275);
+  --color-indigo-900: oklch(0.92 0.08 275);
+}

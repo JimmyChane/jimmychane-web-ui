@@ -7,8 +7,8 @@ export const PROJECT_MYFURCON_2026: ProjectModel = {
   title: 'MYFURCON 2026',
   subtitle: 'Furry Convention',
 
-  link: 'https://myfur.org/',
+  link: 'https://myfur.org/2026',
   techStacks: ['Vue.js', 'HTML', 'TypeScript', 'CSS', 'SCSS', 'PWA'],
 
-  statuses: ['developing', 'active'],
+  statuses: ['archive'],
 };

@@ -1,4 +1,4 @@
-export type ProjectStatusCode = 'active' | 'developing' | 'deprecated';
+export type ProjectStatusCode = 'active' | 'developing' | 'archive' | 'deprecated';
 
 export interface ProjectModel {
   thumbnail: string;

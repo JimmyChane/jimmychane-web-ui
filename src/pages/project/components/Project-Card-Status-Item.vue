@@ -11,6 +11,8 @@ const text = computed<string>(() => {
       return 'ACTIVE';
     case 'developing':
       return 'DEVELOPING';
+    case 'archive':
+      return 'ARCHIVE';
     case 'deprecated':
       return 'DEPRECATED';
   }
@@ -21,6 +23,8 @@ const color = computed<string>(() => {
       return 'green';
     case 'developing':
       return 'orange';
+    case 'archive':
+      return 'blue';
     case 'deprecated':
       return 'red';
   }
@@ -70,7 +74,10 @@ const color = computed<string>(() => {
     background-color: var(--color-emerald-400);
   }
   &[data-color='orange'] {
-    background-color: var(--color-amber-300);
+    background-color: var(--color-amber-400);
+  }
+  &[data-color='blue'] {
+    background-color: var(--color-blue-400);
   }
   &[data-color='red'] {
     background-color: var(--color-ruby-400);
