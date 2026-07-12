@@ -5,6 +5,7 @@
 interface ImportMetaEnv {
   readonly APP_NAME: string;
   readonly APP_VERSION: string;
+  readonly APP_DATE: number;
 }
 
 interface ImportMeta {

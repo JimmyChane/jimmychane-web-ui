@@ -1,10 +1,13 @@
 <script setup lang="ts">
-import { APP_VERSION } from '@/config/env';
+import dayjs from 'dayjs';
+
+import { APP_DATE, APP_VERSION } from '@/config/env';
 </script>
 
 <template>
   <div class="App-footer">
     <span>v{{ APP_VERSION }}</span>
+    <span>{{ dayjs(APP_DATE).format('YYYYMMDD') }}</span>
   </div>
 </template>
 

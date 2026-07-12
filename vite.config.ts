@@ -47,6 +47,7 @@ export default defineConfig(() => {
     define: {
       'import.meta.env.APP_VERSION': JSON.stringify(Package.version),
       'import.meta.env.APP_NAME': JSON.stringify(Package.name),
+      'import.meta.env.APP_DATE': `"${new Date().toISOString()}"`,
     },
     resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)), vue: resolve('./node_modules/vue') } },
   };
