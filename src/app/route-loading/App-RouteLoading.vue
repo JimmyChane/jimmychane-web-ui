@@ -1,31 +1,58 @@
 <script setup lang="ts">
 import { useLoadingAnimate } from '@chanzor/vue-use';
-import { ref } from 'vue';
+import { onUnmounted } from 'vue';
 import { useRouter } from 'vue-router';
 
 const router = useRouter();
-
 const { opacity, percentageOutput, animateStart, animateEnd } = useLoadingAnimate();
 
-const isRouteBeforeOnce = ref(false);
-const isRouteWatchOnce = ref(false);
+let startTimeout: ReturnType<typeof setTimeout> | null = null;
+let isAnimating = false;
 
-// TODO: fix, potential route each back and forward
-router.beforeEach((_to, _from, next) => {
-  if (!isRouteBeforeOnce.value) {
-    isRouteBeforeOnce.value = true;
-  } else {
+const THROTTLE_MS = 150;
+
+function startLoading() {
+  if (startTimeout) clearTimeout(startTimeout);
+
+  startTimeout = setTimeout(() => {
+    isAnimating = true;
     animateStart();
+  }, THROTTLE_MS);
+}
+
+function stopLoading() {
+  if (startTimeout) {
+    clearTimeout(startTimeout);
+    startTimeout = null;
   }
 
-  next();
-});
-router.afterEach(() => {
-  if (!isRouteWatchOnce.value) {
-    isRouteWatchOnce.value = true;
-  } else {
+  if (isAnimating) {
+    isAnimating = false;
     animateEnd();
   }
+}
+
+const removeBefore = router.beforeEach((to, from) => {
+  if (to.path === from.path) return;
+
+  startLoading();
+});
+
+const removeAfter = router.afterEach((to, from) => {
+  if (to.path === from.path) return;
+
+  stopLoading();
+});
+
+const removeError = router.onError(() => {
+  stopLoading();
+});
+
+onUnmounted(() => {
+  removeBefore();
+  removeAfter();
+  removeError();
+  if (startTimeout) clearTimeout(startTimeout);
 });
 </script>
 
@@ -48,6 +75,7 @@ router.afterEach(() => {
   user-select: none;
 
   & > span {
+    display: block;
     width: calc(100% * var(--percentage));
     min-height: var(--height);
 
