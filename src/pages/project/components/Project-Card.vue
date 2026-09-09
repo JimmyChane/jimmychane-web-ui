@@ -7,6 +7,7 @@ import { ref, useTemplateRef } from 'vue';
 import type { ProjectModel } from '@/config/project/project.meta';
 
 import AppLabel from '@/components/AppLabel.vue';
+import ExternalIcon from '@/components/icon/External.icon.vue';
 
 import ProjectCardStatus from './Project-Card-Status.vue';
 
@@ -52,8 +53,10 @@ const showImageDelayed = computedAsync(async () => {
       </div>
 
       <div class="project-card-footer">
-        <!-- TODO: add icon-external button -->
-        <a :href="model.link" target="_blank">View Project</a>
+        <a :href="model.link" target="_blank">
+          View Project
+          <ExternalIcon />
+        </a>
       </div>
     </div>
   </div>

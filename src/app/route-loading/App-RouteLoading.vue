@@ -57,13 +57,13 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div class="app-route-load" style="z-index: 99">
+  <div class="app-route-loading" style="z-index: 99">
     <span :style="{ '--percentage': percentageOutput, opacity: opacity }"></span>
   </div>
 </template>
 
 <style lang="scss" scoped>
-.app-route-load {
+.app-route-loading {
   --height: 4px;
 
   min-width: 100%;

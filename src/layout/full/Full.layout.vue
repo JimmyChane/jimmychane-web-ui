@@ -37,7 +37,6 @@ const { y } = useScroll(layoutBodyRef, { behavior: 'smooth' });
 <style lang="scss">
 .full-layout {
   --actionbar-height: 4.5rem;
-  --statusbar-height: 1.5rem;
 
   position: relative;
 

@@ -5,16 +5,20 @@ import { APP_DATE, APP_VERSION } from '@/config/env';
 </script>
 
 <template>
-  <div class="App-footer">
+  <div class="app-statusbar">
     <span>v{{ APP_VERSION }}</span>
     <span>{{ dayjs(APP_DATE).format('YYYYMMDD') }}</span>
   </div>
 </template>
 
 <style lang="scss" scoped>
-.App-footer {
+.app-statusbar {
+  --height: 2rem;
+
   width: 100%;
-  height: var(--statusbar-height);
+  height: var(--height);
+  min-height: var(--height);
+  max-height: var(--height);
 
   gap: 0.5rem;
   display: flex;
@@ -26,6 +30,7 @@ import { APP_DATE, APP_VERSION } from '@/config/env';
   font-size: 0.6rem;
 
   background-color: var(--background-color-opacity50);
+  color: var(--text-color-opacity50);
 
   transition: background-color 200ms ease;
 

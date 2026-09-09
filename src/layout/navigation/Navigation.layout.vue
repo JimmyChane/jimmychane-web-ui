@@ -64,7 +64,6 @@ onMounted(() => {
 <style lang="scss">
 .navigation-layout {
   --actionbar-height: 4.5rem;
-  --statusbar-height: 1.5rem;
   --content-max-width: 60rem;
 
   position: relative;
