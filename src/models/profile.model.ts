@@ -2,7 +2,7 @@ import type { SocialModel } from './social.model';
 
 export interface ProfileModel {
   name: string;
-  labels: string[];
+  labels?: string[];
   socials: SocialModel[];
   description: string;
 

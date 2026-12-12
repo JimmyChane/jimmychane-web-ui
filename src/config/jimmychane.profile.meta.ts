@@ -10,7 +10,6 @@ import {
 
 export const PROFILE_JIMMYCHANE: ProfileModel = {
   name: 'Jimmy Chane',
-  labels: ['Build website', 'Draw for fun'],
   socials: [
     { socialPlatform: SOCIAL_PLATFORM_TWITTER, href: 'https://twitter.com/jimmykajun' },
     { socialPlatform: SOCIAL_PLATFORM_TELEGRAM, href: 'https://t.me/Jimmy612' },

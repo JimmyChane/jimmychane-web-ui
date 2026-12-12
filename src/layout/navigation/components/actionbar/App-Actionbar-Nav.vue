@@ -2,9 +2,9 @@
 import { computed } from 'vue';
 import { useRoute } from 'vue-router';
 
-import type { AppRoute } from '@/stores/navigation.store';
+import type { AppRouteOption } from '@/stores/navigation.store';
 
-const props = defineProps<{ item: AppRoute }>();
+const props = defineProps<{ item: AppRouteOption }>();
 const route = useRoute();
 const isSelected = computed(() => route.name === props.item.id);
 </script>

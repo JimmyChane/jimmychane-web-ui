@@ -3,10 +3,10 @@ import { useAspectRatioHeight } from '@chanzor/vue-use';
 import { useElementSize } from '@vueuse/core';
 import { type ComputedRef, computed, useTemplateRef } from 'vue';
 
-import { AppRoute } from '@/stores/navigation.store';
+import type { AppRouteOption } from '@/stores/navigation.store';
 import { useWindowStore } from '@/stores/store';
 
-defineProps<{ route: AppRoute; type: 'fursona' | 'project' | 'favorite' }>();
+defineProps<{ route: AppRouteOption; type: 'fursona' | 'project' | 'favorite' }>();
 
 const windowStore = useWindowStore();
 const aspectRatio = computed(() => {
